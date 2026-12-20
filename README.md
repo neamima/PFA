@@ -82,6 +82,12 @@ See [`backend/src/train.py`](backend/src/train.py) and the notebooks in [`notebo
 |---|---|
 | ![Patient history](docs/images/app-history.png) | ![Admin dashboard](docs/images/app-admin-users.png) |
 
+<details>
+<summary>Admin: audit log</summary>
+
+![Audit log](docs/images/app-admin-logs.png)
+</details>
+
 - **Users**: upload an image with clinical data (age, sex, lesion location), get the predicted class and a confidence score, and browse their history.
 - **Admins**: list and delete users (with their images and diagnoses), inspect a patient's history and read the audit log of logins.
 
